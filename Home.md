@@ -1,4 +1,4 @@
-![Logo](tfsaggregator.svg)
+![Logo](tfsaggregator.png)
 
 This server side plugin for TFS 2013 and later enables dynamic calculation of field values in TFS and more.
 (For example: Dev work + Test Work = Total Work).
