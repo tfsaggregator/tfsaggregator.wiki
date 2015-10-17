@@ -1,3 +1,15 @@
+## Pre-requisites
+
+### Windows Event log
+
+The TFS Aggregator plugins writes to Windows Event log critical errors; the **TFSAggregator** Source must be defined in the Application log. The install scripts takes care of this.
+
+### Account permissions
+
+The TFS service account must have permissions to change your work items (on behalf of others if you have enabled impersonation).
+
+
+
 # Automated Setup
 
 
@@ -6,7 +18,7 @@
  1. Download and extract the binaries from the latest release
  2. Run the `install.ps1` script, using an elevated Powershell prompt
 
-A default Policy file is installed without overwriting an existing `TFSAggregator2.ServerPlugin.policies` copy.
+The default no-op Policy file `samples\TFSAggregator2.ServerPlugin.policies` is installed. An existing file is not overwritten.
 
 
 ## Uninstall script
@@ -22,7 +34,7 @@ Run the `uninstall.ps1` script, using an elevated Powershell prompt
 
 # Configure
 
-To configure Aggregator you must deploy new rules in the policy file.
+To configure Aggregator you must add new rules in the policy file.
  
  1. Edit a copy of the sample `TFSAggregator2.ServerPlugin.policies` file.
  2. Test your new policy using `TFSAggregator2.ConsoleApp.exe` command line tool
@@ -30,7 +42,7 @@ To configure Aggregator you must deploy new rules in the policy file.
     `C:\Program Files\Microsoft Team Foundation Server 14.0\Application Tier\Web Services\bin\Plugins` 
  4. Verify that your new policy works; see [TFS Aggregator Troubleshooting](Troubleshooting) in case of problems.
 
- See (Console Application)[Console-App.md] for more information on using the command line tool.
+See [Console Application](Console-App) for more information on using the command line tool.
 
 
 # Manual Setup

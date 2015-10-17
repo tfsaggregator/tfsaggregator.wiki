@@ -1,10 +1,6 @@
 TFSAggregator2.ServerPlugin.policies syntax
 ================================================
 
-A complete sample can be found at `..\UnitTests.Core\ConfigurationsForTests\syntax.xml`.
-
-The XML Schema definition is in file `..\Aggregator.Core\Configuration\AggregatorConfiguration.xsd`.
-
 ```
 <?xml version="1.0" encoding="utf-8"?>
 ```
@@ -82,7 +78,7 @@ Valid values are:
    The `self` (`$self` in PowerShell) variable contains the work item that triggered the plugin.
 
 We recommended using [CDATA](http://www.w3.org/TR/REC-xml/#sec-cdata-sect) to wrap script code.
-See [Scripting](Scripting) for additional details.
+See [Scripting](Scripting) for additional details on Rules' code.
 
 ```
     <policy name="DefaultPolicy">

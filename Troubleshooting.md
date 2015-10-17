@@ -28,7 +28,7 @@ The `TFSAggregator2.ConsoleApp.exe` command line tool is extremely useful to tes
 TFSAggregator2.ConsoleApp.exe run --logLevel=diagnostic --policyFile=samples\TFSAggregator2.ServerPlugin.policies --teamProjectCollectionUrl=http://localhost:8080/tfs/DefaultCollection --teamProjectName=TfsAggregatorTest1 --workItemId=42
 ```
 
-See (Console Application)[Console-App.md] for more details.
+See [Console Application](Console-App) for more information on using the command line tool.
 
 
 ## Enable Logging
@@ -47,19 +47,20 @@ Use a value like `Verbose` or `Diagnostic`.
 ```
 
 Then you need to download **DebugView** from Microsoft's SysInternals site.
+
 DebugView is a Trace Listener and will capture the trace messages from TFSAggregator.
+![TFSAggregator messages in DebugView](https://github.com/tfsaggregator/tfsaggregator/wiki/messages-in-dbgview.png)
+
 > **You have to run DebugView on _all_ TFS Application Tier machines**.
 
-We would recommend adding the following filter to DebugView so that you only see the TFSAggregator traces.
+We would recommend adding the `*TFSAggregator:*` filter to DebugView so that you only see the TFSAggregator traces.
 
-```
-*TFSAggregator:*
-```
+![](https://github.com/tfsaggregator/tfsaggregator/wiki/dbg-view-filter.png)
 
 Make sure to enable the **Capture Global Win32** option.
 Download DebugView at <http://technet.microsoft.com/en-us/sysinternals/bb896647>.
 
-Note that you can use the [`logger` object](Scripting) to trace values from within the rules.
+Note that you can use the [`logger` object](Scripting) in your rules to trace execution and  values.
 
 
 ## Support
@@ -68,9 +69,10 @@ If you check all the above items and it still does not work , create a new Issue
 
  * Aggregator version
  * TFS version
- * Content of `TFSAggregator2.ServerPlugin.policies` file (e.g. save it on https://gist.github.com/ and copy the link in the Issue)
+ * Content of your `TFSAggregator2.ServerPlugin.policies` file (e.g. save it on <https://gist.github.com/> and copy the link in the Issue)
  * Definition of your work item types (use [witadmin exportwitd](https://msdn.microsoft.com/en-us/library/dd312129.aspx))
 
-> **Remove any sensitive information before posting**
+> **Remove any sensitive information before posting!**
   
 Consider that this is a voluntary work and we have families and daily jobs, which means: no guarantee of fast response.
+Timezone differences may also impact on response times.
