@@ -1,18 +1,30 @@
+The examples are in C#
+
+## Use Fields' Reference Names
+
+Write your rules using the Reference name for fields, e.g. `Microsoft.VSTS.Common.Priority`.
+That way your rules will work on process templates in different languages: **Priority** becomes **Priorität** in a German template.
+Also the name may change in different template or newer version of the same template. Your rules are more likely to survive TFS upgrades unharmed.
+
+
+
 ## Field can be null
 
-Style #1
+Remember that a work item field value is of type `object` and can be null.
+
+Style #1: use the [null-coalescing operator](https://msdn.microsoft.com/en-us/library/ms173224.aspx)
 ```
 (double)(self.Parent["Microsoft.VSTS.Scheduling.OriginalEstimate"] ?? 0d)
 ```
 notice the parentheses and the cast.
 
-Style #2
+Style #2: use the `GetField` helper function
 ```
 self.Parent.GetField<double>("Microsoft.VSTS.Scheduling.OriginalEstimate", 0d)
 ```
-use the `GetField` helper function.
+internally uses a `try..catch` block.
 
-Style #3
+Style #3: check the Valid property
 
 ```
 var parentField = self.Parent["Microsoft.VSTS.Scheduling.OriginalEstimate"];
@@ -24,78 +36,62 @@ notice that parent field is left untouched is it has no value.
 
 
 
-## Pick children satisfying condition
+## Trace your steps
+
+Consider using the logger object in non-trivial rules or when you are uncertain of the values in use.
 
 ```
-var child in self.Children.Where(
-   child => child.Field.Any(
-      field => field.ReferenceName == "Custom.Product")
-);
-```
-
-
-
-## Using Linq to Aggregate
-
-```
-<rule name="RollupTask" appliesTo="Task"><![CDATA[
 if (self.HasParent())
 {
     var parent = self.Parent;
+    logger.Log("Task #{0} updates {1} #{2}", self.Id, parent.TypeName, parent.Id);
+    
     parent["Microsoft.VSTS.Scheduling.CompletedWork"] = parent.Children.Sum(task => task.GetField<double>("Microsoft.VSTS.Scheduling.CompletedWork", 0d));
     parent["Microsoft.VSTS.Scheduling.RemainingWork"] = parent.Children.Sum(task => task.GetField<double>("Microsoft.VSTS.Scheduling.RemainingWork", 0d));
-    parent["Microsoft.VSTS.Scheduling.OriginalEstimate"] = parent.Children.Sum(task => task.GetField<double>("Microsoft.VSTS.Scheduling.OriginalEstimate", 0d));
-}
-]]></rule>
-```
-
-
-
-## History field
-
-the history field always appends a new message
-
-This code causes an infinite loop (stopped by the 
-```
-self.History = "Hello";
-```
-
-### Some background information
-
-The TFS aggregator only updates a work item if any field has changed by its calculations. If the calculations yield the same value as last time, the work item is considered clean and no new revision is created.
-
-The History field is a strange kind of field, it always being empty, unless you've added a new value to it while processing. Therefore, setting the history field to anything other than `string.Empty` or `null` will cause a workitem to be saved.
-
-Whenever a workitem is saved, the TFS Aggregator triggers again. This is by design and allows for cascading rules. It's also why we've recently added a rate limiter. Normally the same set of rules triggers again, all calculations yield the same value and that breaks the loop that would otherwise be created.
-
-*Except* when a rule always sets the value of the history field. As it was **empty** when we started calculating and is now **not empty** it will cause the work item to be saved.
-
-To prevent this from happening there are a few things you can do:
-
- 1. Before setting the History field, check the `.IsDirty` property of the work item. If it's not dirty, don't add anything to the history.
- 2. Iterate through the revisions of the work item to ensure that you're not adding the same comment you added last time. This causes additional database and network traffic, and is therefore less desirable.
- 3. Don't store your data in the History Field, instead stick it in a custom field or use any of the pre-existing fields to store your data in. (Don't append to an existing field as that would cause the same behavior)
- 4. If you're not using Impersonation, check whether the "_Changed By_" field is set to the service account and assume that the changes are not made by a human, therefore skipping the changes to the history field.
-
-### Marker Technique
-
-This corresponds to suggestion #2, i.e. using a Marker to distinguish between user and rule changes.
-
-```
-const string HistoryMarker = "===";
-
-var lastRevision = self.LastRevision;
-var history = lastRevision.Fields["History"];
-string lastValue = (string) history.Value;
-
-logger.Log("At revision {0} History value is '{1}'", lastRevision.Index, lastValue);
-
-if (!lastValue.StartsWith(HistoryMarker))
-{
-  self.History = HistoryMarker + "Hello";
-  logger.Log("Marker added");
+    
+    logger.Log("CompletedWork is {0}, RemainingWork is {1}", parent["Microsoft.VSTS.Scheduling.CompletedWork"], parent["Microsoft.VSTS.Scheduling.RemainingWork"]);
 }
 ```
+
+The output is visible using **DebugView** from Microsoft's SysInternals site at <http://technet.microsoft.com/en-us/sysinternals/bb896647>.
+
+DebugView is a Trace Listener and will capture the trace messages from TFSAggregator.
+![TFSAggregator messages in DebugView](https://github.com/tfsaggregator/tfsaggregator/wiki/messages-in-dbgview.png)
+
+We would recommend adding the `*TFSAggregator:*` filter to DebugView so that you only see the TFSAggregator traces.
+![](https://github.com/tfsaggregator/tfsaggregator/wiki/dbg-view-filter.png)
+
+Make sure to enable the **Capture Global Win32** option.
+
+> **You have to run DebugView on _all_ TFS Application Tier machines**.
+
+
+
+## Infinite cycle
+
+Always set a Rate Limit feature to limit the damage of infinite loops.
+
+```
+<AggregatorConfiguration>
+    <runtime>
+        <rateLimiting interval="00:00:01.00" changes="5" />
+```
+
+
+## Use Template Scope
+
+Instead of scoping Rules to a Collection or a set of Projects, you can define to apply the Rules to any Project using a specific template. E.g.
+```
+<templateScope name="Scrum" />
+```
+Remember that the name is matched exactly.
+Verify before each TFS upgrade if any Process Template has changed name and update your policies eventually. 
+
+
+## Use *hasFields* instead of *appliesTo*
+
+The `appliesTo` filter restrict a Rule to a specif set of work item types.
+You can define a more generic rule using the `hasFields` filter. Using it the code does not depends on specific work item type and the way they are named.
 
 
 
