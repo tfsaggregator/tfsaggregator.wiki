@@ -1,5 +1,4 @@
-Sample polices
-================================================
+## Sample polices
 
 The Unit tests use policy files from `UnitTests.Core\ConfigurationsForTests` folder, this are the most correct and tested. They do not show how to solve real world 
 
@@ -8,8 +7,7 @@ The `samples\TFSAggregator2.ServerPlugin.policies` should be your **starting poi
 From time to time, we test the policies contained in the `ManualTests` folder. They are good to learn but should not be trusted 100%, at least until we are able to setup automated integration testing.
 
 
-Example Aggregations
-================================================
+## Example Aggregations
 
 ```
 <rule name="Sum" appliesTo="Task" hasFields="Title,Description"><![CDATA[
