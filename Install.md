@@ -52,7 +52,7 @@ See [Console Application](Console-App) for more information on using the command
 
  1. Download and extract the binaries from the latest release
  2. Create `TFSAggregator2.ServerPlugin.policies` using one of the provides examples to build your actual policy.
-    - You will find the [complete syntax](Policy-Syntax) and [examples](Policy-Examples.md) following the links.
+    - You will find the [complete syntax](Policy-Syntax) and [examples](Policy-Examples) following the links.
  3. Test your policy using  `TFSAggregator2.ConsoleApp.exe` command line tool, see [TFS Aggregator Troubleshooting](Troubleshooting).
  4. Register the EventLog source for TFS Aggregator, using an elevated Powershell prompt, by running
     ```
