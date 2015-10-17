@@ -4,9 +4,8 @@ The examples are in C#
 
 Write your rules using the Reference name for fields, e.g. `Microsoft.VSTS.Common.Priority`.
 That way your rules will work on process templates in different languages: **Priority** becomes **Priorität** in a German template.
+
 Also the name may change in different template or newer version of the same template. Your rules are more likely to survive TFS upgrades unharmed.
-
-
 
 ## Field can be null
 
@@ -90,8 +89,10 @@ Verify before each TFS upgrade if any Process Template has changed name and upda
 
 ## Use *hasFields* instead of *appliesTo*
 
-The `appliesTo` filter restrict a Rule to a specif set of work item types.
+The `appliesTo` filter restrict a Rule to a specific set of work item types.
 You can define a more generic rule using the `hasFields` filter. Using it the code does not depends on specific work item type and the way they are named.
+
+This has the advantage that the rule will also work when people customize the template by copying an existing Work Item Type, like `Task` -> `In Sprint Bug`. 
 
 
 
