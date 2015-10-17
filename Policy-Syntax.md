@@ -1,6 +1,3 @@
-TFSAggregator2.ServerPlugin.policies syntax
-================================================
-
 ```
 <?xml version="1.0" encoding="utf-8"?>
 ```
