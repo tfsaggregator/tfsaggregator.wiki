@@ -1,5 +1,3 @@
-# Use Console Application
-
 The `TFSAggregator2.ConsoleApp.exe` command line tool is extremely useful to test and validate
 your policy files before applying to TFS.
 
@@ -15,17 +13,17 @@ The only supported command is `run`.
 
 If you launch the command without arguments, it will display an help screen. 
 
-## Options
-<options> available:
+### Options
+The available options are:
 
-| Option (short form) | Option (long form) | Usage                                                                               |
-|---------------------|--------------------|-------------------------------------------------------------------------------------|
-| -h  | --help                             | Shows help message and exit                                                         |
-| -f  | --policyFile=VALUE                 | Policy file to test                                                                 |
-| -c  | --teamProjectCollectionUrl=VALUE   | TFS Team Project Collection Url, e.g. `http://localhost:8080/tfs/DefaultCollection` |
-| -p  | --teamProjectName=VALUE            | TFS Team Project                                                                    |
-| -n  | --id=VALUE <br> --workItemId=VALUE | Work Item Id                                                                        |
-| -l  | --logLevel=VALUE                   | Logging level (critical, error, warning, information, normal, verbose, diagnostic)  |
+| Option (short) | Option (long form) | Usage                                                                               |
+|----------------|--------------------|-------------------------------------------------------------------------------------|
+| `-h` | `--help`                           | Shows help message and exit                                                         |
+| `-f` | `--policyFile=VALUE`               | Policy file to test                                                                 |
+| `-c` | `--teamProjectCollectionUrl=VALUE` | TFS Team Project Collection Url, e.g. `http://localhost:8080/tfs/DefaultCollection` |
+| `-p` | `--teamProjectName=VALUE`          | TFS Team Project                                                                    |
+| `-n` | `--id=VALUE <br> --workItemId=VALUE` | Work Item Id                                                                        |
+| `-l` | `--logLevel=VALUE`                 | Logging level (critical, error, warning, information, normal, verbose, diagnostic)  |
 
 The log level specified on the command line takes precedence over the level written in the policy file. 
 
