@@ -1,22 +1,33 @@
-# Languages
+## Script languages
 
-## `C#`
-You can use only types from `System.dll` or `Microsoft.TeamFoundation.WorkItemTracking.Client`.
-Any other reference will result in compile errors. 
+You can use C# and VB.Net to write your rules. Powershell also works but we had little tested it.
+
+### C# and VB
+You can use only types from these assemblies:
+ * `System`
+ * `System.Core`
+ * `Microsoft.TeamFoundation.WorkItemTracking.Client`
+Any other reference will result in compile errors.
+
+The following namespaces are imported (C# `using`, VB `Imports`):
+ * `Microsoft.TeamFoundation.WorkItemTracking.Client`
+ * `System.Linq`
 
 
 
-# Object Model
 
-Aggregator exposes two pre-defined variables:
+## Object Model
+
+Aggregator exposes three predefined variables to your rules:
 
  - `self` as the pivot for all computation.
  - `store` to access the entire set of work items.
+ - `logger` to add a trace message to the log output
 
-## self
+## _self_ predefined variable
 
 Represents the work item that triggered the rule.
-You can access the [Fields](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.field.aspx) using either syntax:
+You can access the [Fields](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.field.aspx) collection using either syntax:
 ```
 self.Field["field_name"]
 ```
@@ -37,11 +48,11 @@ The [`IsValid`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundatio
 You can get the [`Id`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.id.aspx) and [`TypeName`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitemtype.name.aspx) of a work item and check the [`History`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.history.aspx).
 
 
-## store
+## _store_ predefined variable
 
 Represents the current Collection's Work Items and exposes only two methods `GetWorkItem` and `MakeNewWorkItem`.
 
-### GetWorkItem
+### GetWorkItem method
 
 Retrieves a work item from the current Collection by ID.
 
@@ -49,7 +60,7 @@ Retrieves a work item from the current Collection by ID.
 var myWorkitem = store.GetWorkItem(42);
 ```
 
-### MakeNewWorkItem
+### MakeNewWorkItem method
 Add a new WorkItem to current Collection.
 
 ```
@@ -60,7 +71,7 @@ You must specify the project and the type. The new work item Fields have default
 it is not committed to the database until all the rules have fired and Aggregator returns control to TFS.
 
 
-## logger
+## _logger_ predefined variable
 
 Allows to add a trace message to the log output via the `Log` method.
 It works like `Console.WriteLine`, accepting a format string followed by optional arguments.
@@ -73,14 +84,14 @@ logger.Log("Hello, World from {1} #{0}!", self.Id, self.TypeName);
 ```
 
 
-## Parent
-Helper property to navigate a work item's parent in the Parent-Child hierarchy.
+## Parent property
+Helper property to navigate a work item's parent in the Parent-Child hierarchy. Applies to any work item object.
 
 ```
 self.Parent["System.Title"]
 ```
 
-## Children
+## Children property
 Helper property to navigate a work item's children in the Parent-Child hierarchy.
 
 ```
@@ -93,8 +104,9 @@ foreach (var child in self.Children)
 }
 ```
 
-## HasParent / HasChildren / HasRelation
-Helper methods to avoid referencing null properties.
+## HasParent / HasChildren / HasRelation methods
+
+Helper methods to avoid referencing null properties. Applies to any work item object.
 ```
 if (self.HasParent()) {
    self.Parent["System.Title"] = "*** " + self.Parent["System.Title"];
@@ -104,7 +116,7 @@ Use the Immutable name of the Link Type, e.g. `System.LinkTypes.Hierarchy-Revers
 
 ## Fluent Queries
 
-You can get work items related using the utility methods to build a query.
+You can get work items related using the utility methods to build a query. Applies to any work item object.
 
  - `WhereTypeIs` filters on work item type
  - `AtMost` depth of search, i.e. maximum number of links to follow
