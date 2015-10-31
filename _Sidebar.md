@@ -13,7 +13,10 @@
  - [Troubleshooting](Troubleshooting)
  - [Security](Security)
 
-[Building and modifying the source code](Developer-Info)
+[Building and modifying](Developer-Intro)
+ - [Source code](Developer-Info)
+ - [Local build](Local-Build)
+ - [CI build](Appveyor)
 
 
 

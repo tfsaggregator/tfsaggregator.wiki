@@ -15,6 +15,8 @@ It is normally used by `Aggregator.ServerPlugin` which intercept the TFS server 
 
 The project is available on [GitHub](https://github.com/tfsaggregator/tfsaggregator).
 We use a simple master/develop/pull-request branching scheme.
+All the source is available in the `TFS-Aggregator-2.sln` Visual Studio 2015 solution.
+To produce the MSI, see [Local build](Local-Build).
 
 
 ## Policy data
@@ -60,27 +62,10 @@ To add a message you have to:
 
 
 
-# Build
-
-To rebuild, edit or debug the code you must use Visual Studio 2015, Community or Professional Edition at a minimum.
-
-Building requires a number of TFS assemblies that cannot be redistributed. You can find the complete list 
-
- - 2013: `References/2013/PLACEHOLDER.txt`
- - 2015: `References/2015/PLACEHOLDER.txt`
- - 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
-
-if you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
-
-We use [AppVeyor](http://www.appveyor.com/) for Continuous Integration, so the `appveyor.yml` file is our CI build script.
-
-
-
 
 # Debugging
 
-For the best development experience, use a TFS 2013 or 2015 Virtual Machine with Visual Studio 2015 installed
-and work directly on the machine.
+For the best development experience, use a TFS 2013 or 2015 Virtual Machine with Visual Studio 2015 installed and work directly on the machine.
 
 You can then set the output folder for the project to
 `C:\Program Files\Microsoft Team Foundation Server 12.0\Application Tier\Web Services\bin\Plugins\`
@@ -109,3 +94,12 @@ echo Deploy complete.
 Do not commit changes to this file!
 
 To debug attach to the `w3wp.exe` on the server and set breakpoints as you would normally.
+
+> Note. Use `12.0` for TFS 2013 and `14.0` for TFS 2015.
+
+
+## Remote Debugging
+
+TFS is not required to successfully build and debug Aggregator. Infact we successfully used [Remote Debugging](https://msdn.microsoft.com/en-us/library/y7f5zaaa.aspx).
+
+See [Local build](Local-Build) for additional details.

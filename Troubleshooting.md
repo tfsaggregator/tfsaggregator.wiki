@@ -10,7 +10,7 @@ Well, this is a check list of things to double check.
  -  If the rule navigates between work items, work items have a proper Link (e.g. Parent-Child).
  -  You copied the DLLs and the Policies file to the plugins location on all TFS Application Tier Servers (Usually at: <Drive>`:\Program Files\Microsoft Team Foundation Server ` _version_`\Application Tier\Web Services\bin\Plugins`)
  -  You have valid names for source and destination fields in `TFSAggregator2.ServerPlugin.policies`.
- -  When you saved the file you saved it as utf-8 encoding (in Notepad++ it is called “utf-8 without BOM”) (This should not be an issue, but it does not hurt to check).
+ -  When you saved the file you saved it as UTF-8 encoding (in Notepad++ it is called “utf-8 without BOM”) (This should not be an issue, but it does not hurt to check).
  -  You have given permission to the user running the plugin, e.g. add the "TFS Service Account" to the **Project Collection Administrators** TFS Group.
  -  When using the Impersonation option, make sure the user executing the plugin (generally the TFS Service account) has the "Make requests on behalf of others" [permission at the server level](https://msdn.microsoft.com/en-us/library/ms252587.aspx)
 
@@ -71,6 +71,8 @@ If you check all the above items and it still does not work , create a new Issue
  * TFS version
  * Content of your `TFSAggregator2.ServerPlugin.policies` file (e.g. save it on <https://gist.github.com/> and copy the link in the Issue)
  * Definition of your work item types (use [witadmin exportwitd](https://msdn.microsoft.com/en-us/library/dd312129.aspx))
+
+If you built the assemblies yourselves, they have a fixed `2.0.0.0` version. Please report, the source code version (Tag or commit SHA) used to build your binaries.  
 
 > **Remove any sensitive information before posting!**
   
