@@ -15,16 +15,19 @@ The TFS service account must have permissions to change your work items (on beha
 Download TFSAggregator MSI file from the latest [Release](https://github.com/tfsaggregator/tfsaggregator/releases).
 
 Unblock the downloaded file.
+
 ![](https://github.com/tfsaggregator/tfsaggregator/wiki/unblock-MSI.png)
 
 Launch the installer and accept the license
+
 ![](https://github.com/tfsaggregator/tfsaggregator/wiki/accept-license.png)
 
 The MSI packages all three Aggregator flavors, one for each supported TFS version.
 The installer detects the TFS version installed and deploy the correct assemblies.
 
 > **The installer detects automatically the TFS version: it fails if TFS is not present.**
-> ![Error message when TFS is not installed](https://github.com/tfsaggregator/tfsaggregator/wiki/TFS-required.png)
+
+![Error message when TFS is not installed](https://github.com/tfsaggregator/tfsaggregator/wiki/TFS-required.png)
 
 It will install under `%ProgramFiles%`, typically `C:\Program Files\TFS Aggregator`, three folders: `bin`, `docs` and `samples`.
 ![](https://github.com/tfsaggregator/tfsaggregator/wiki/program-files.png)
