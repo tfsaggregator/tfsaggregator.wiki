@@ -1,6 +1,7 @@
 So, you want to build yourself the binaries of you have a bug to fix.
 
 To enhance or fix bugs, please read [Source code](Developer-Info) page to introduce yourself to the code. In [Local build](Local-Build), we describe the build process: a mandatory read.
+Useful tips are contained in [Debugging](Debugging) and [Troubleshooting](Troubleshooting) pages.
 
 Note that to rebuild, edit or debug the code you must use Visual Studio 2015, Community or Professional Edition at a minimum.
 TFS is not required: you can use Remote Debugging. 

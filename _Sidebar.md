@@ -16,11 +16,5 @@
 [Building and modifying](Developer-Intro)
  - [Source code](Developer-Info)
  - [Local build](Local-Build)
+ - [Debugging](Debugging)
  - [CI build](Appveyor)
-
-
-
-
-
-
-
