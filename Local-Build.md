@@ -64,4 +64,4 @@ msbuild build-installer.proj /p:Configuration=Release /p:BuildSolution=False /p:
 
 MSI file is available in `Setup.Aggregator\bin\$(Configuration)` as `TFSAggregator-0.0.2-local-$(Configuration).msi`. Notice the zero version number to highlight that is has been produced locally.
 
-> **Caveat: avoid modifying anything in this area unless you are fluent in MSBuild, WiX and Windows Installer technologies. **
+> **Caveat: avoid modifying anything in this area unless you are fluent in MSBuild, WiX and Windows Installer technologies.**
