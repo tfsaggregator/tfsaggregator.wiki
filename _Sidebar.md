@@ -14,7 +14,7 @@
  - [Security](Security)
 
 [Building and modifying](Developer-Intro)
- - [Source code](Developer-Info)
+ - [Source code](Source-Code)
  - [Local build](Local-Build)
  - [Debugging](Debugging)
- - [CI build](Appveyor)
+ - [CI build](Continuous-Integration)
