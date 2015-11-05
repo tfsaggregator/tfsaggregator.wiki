@@ -36,33 +36,25 @@ TFSAggregator2.ConsoleApp.exe run --policyFile=samples\TFSAggregator2.ServerPlug
 
 ### Sample output
 
-The output from the previous invocation should be similar to the following. 
-<pre>
+The output from the previous invocation should be similar to the following screenshot. 
 
-Aggregator.ConsoleApp 2.0-beta
-Console tool to test TFS Aggregator polices
-Build: 2.0.0.0, Configuration: Debug
-Copyright (c) TFS Aggregator Team 2015
-
-Executing run (Applies a policy file to specified work item):
-
-[Information] 00.056 Configuration loaded successfully from 'C:\Repos\GitHub\tfsaggregator\samples\TFSAggregator2.ServerPlugin.policies'
-<span style="color:blue">[Verbose]     00.058 Building Script Engine for C#</span>
-[Information] 00.892 Starting processing on workitem #1
-<span style="color:blue">[Verbose]     03.049 Policy 'MyFirstPolicy' applies</span>
-<span style="color:blue">[Verbose]     03.050 Evaluating Rule 'MyFirstRule'</span>
-[Information] 03.055 Processing completed: Success
-<span style="color:green">Succeeded.</span>
-
-</pre>
+![Console App screenshot](https://github.com/tfsaggregator/tfsaggregator/wiki/console-app.png)
 
 
 
-## Differences from TFS
+## Differences from TFS Plugin
 
-Here are some major differences.
+Here are some major behavioral differences.
 
  * All logging is redirected to the console.
  * If a work item is changed by the rule, it will be processed again by the tool to emulate TFS behavior.
  * The order of processing may be different from TFS.
  * TFS may use different application tier servers to process rules.
+
+The following diagrams may help understand the control flow.
+
+![Plugin flow](https://github.com/tfsaggregator/tfsaggregator/wiki/live-scenario.png)
+**Normal flow using plugin**
+
+![Console App flow](https://github.com/tfsaggregator/tfsaggregator/wiki/test-scenario.png)
+**Development flow using Console Application**

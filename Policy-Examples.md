@@ -9,6 +9,8 @@ From time to time, we test the policies contained in the `ManualTests` folder. T
 
 ## Example Aggregations
 
+### Calculated field
+
 ```
 <rule name="Sum" appliesTo="Task" hasFields="Title,Description"><![CDATA[
     self["Estimated Work"] = (double)self["Estimated Dev Work"] + (double)self["Estimated Test Work"];
@@ -17,6 +19,10 @@ From time to time, we test the policies contained in the `ManualTests` folder. T
 
 This aggregation will total the values found in the Estimated Dev Work and Estimated Test Work fields for any Task work item.
 The total will be placed in the Estimated Work field on the same work item as the source values were found.
+
+![Calculated field in form](https://github.com/tfsaggregator/tfsaggregator/wiki/calculated-field.png)
+
+### Rollup field on parent
 
 ```
 <rule name="Rollup" hasFields="Estimated Dev Work;Estimated Test Work"><![CDATA[

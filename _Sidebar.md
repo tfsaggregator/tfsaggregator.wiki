@@ -1,6 +1,9 @@
 **[Start page](Home)**
 
-[Writing Rules and Policies](Writing-Rules)
+[How it Works](How-it-Works)
+
+## Writing Rules and Policies
+ - [Writing Rules and Policies](Writing-Rules)
  - [Configuration XML syntax](Policy-Syntax)
  - [Scripting Rules](Scripting)
  - [Examples of Policies](Policy-Examples)
@@ -8,12 +11,14 @@
  - [Common Pitfalls](Scripting-Pitfalls)
  - [Upgrading from v1](Upgrade-from-v1)
 
-[Install and test](Install)
+## Install and test
+ - [Installing](Install)
  - [Using the console to test Policies](Console-App)
  - [Troubleshooting](Troubleshooting)
- - [Security](Security)
+ - [Security Considerations](Security)
 
-[Building and modifying](Developer-Intro)
+## Building and modifying 
+ - [Introduction to Contributors](Developer-Intro)
  - [Source code](Source-Code)
  - [Local build](Local-Build)
  - [Debugging](Debugging)
