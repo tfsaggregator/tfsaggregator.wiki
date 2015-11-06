@@ -24,6 +24,9 @@ Aggregator exposes three predefined variables to your rules:
  - `store` to access the entire set of work items.
  - `logger` to add a trace message to the log output
 
+We will refer the TeamCollection containing the `self` work item as the *current* Collection. 
+
+
 ## _self_ predefined variable
 
 Represents the work item that triggered the rule.
@@ -42,6 +45,11 @@ For numeric and dates you may prefer using
 ```
 var num = self.GetField<int>("field_name", 42);
 ```
+for other type of fields we suggest to use the following syntax
+```
+var str = self["field_name"]?.ToString();
+```
+
 
 The [`IsValid`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.isvalid.aspx) method is important to check is you set some invalid field value on a work item.
 
@@ -64,11 +72,20 @@ var myWorkitem = store.GetWorkItem(42);
 Add a new WorkItem to current Collection.
 
 ```
+var newWorkItem = store.MakeNewWorkItem(self, "Bug");
+```
+
+This syntax will create the new work item in the same TeamProject as `self`.  
+
+```
 var newWorkItem = store.MakeNewWorkItem("MyProject", "Bug");
 ```
 
-You must specify the project and the type. The new work item Fields have default values;
-it is not committed to the database until all the rules have fired and Aggregator returns control to TFS.
+Using this overload, you can specify the TeamProject.
+
+Both methods require specifying the new work item's type.
+
+The new work item Fields have default values; it is not committed to the database until all the rules have fired and Aggregator returns control to TFS.
 
 
 ## _logger_ predefined variable
