@@ -7,4 +7,6 @@ The XML Schema definition is in file `Aggregator.Core\Configuration\AggregatorCo
 It can also help you editing the policy file in Visual Studio.
 Open TfsAggregator2 solution in Visual Studio, open a policy file using built-in Xml editor, Select **XML** from the main menu, then **Schemas**. In the dialog windows select **Use this Schema** for `AggregatorConfiguration.xsd` from the drop-down list.
 ![Select AggregatorConfiguration.xsd](https://github.com/tfsaggregator/tfsaggregator/wiki/VisualStudio-Xml-Schema.png)
+______
 
+Next topic: [Scripting Rules](Scripting)

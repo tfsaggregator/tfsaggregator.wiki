@@ -59,5 +59,7 @@ if (!lastValue.StartsWith(HistoryMarker))
 }
 ```
 
+______
 
-
+Previous topic: [Tricks&Tips](Scripting-Tricks-n-Tips)
+Next topic: [Upgrading from v1](Upgrade-from-v1)

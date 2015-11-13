@@ -68,3 +68,7 @@ if (self.HasParent())
 This rule updates a Product Backlog Item or Bug whenever any child Task is added or changes. The _Completed Work_, _Remaining Work_ and _Original Estimate_ on the parent become the sum of the corresponding fields of children Tasks.
 Note that children Bug or Test Case do not update the parent.
 
+______
+
+Previous topic: [Object Reference](Object-Model)
+Next topic: [Tricks&Tips](Scripting-Tricks-n-Tips)

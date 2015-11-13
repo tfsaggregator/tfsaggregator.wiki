@@ -6,6 +6,7 @@
  - [Writing Rules and Policies](Writing-Rules)
  - [Configuration XML syntax](Policy-Syntax)
  - [Scripting Rules](Scripting)
+ - [Object Reference](Object-Model)
  - [Examples of Policies](Policy-Examples)
  - [Tricks&Tips](Scripting-Tricks-n-Tips)
  - [Common Pitfalls](Scripting-Pitfalls)

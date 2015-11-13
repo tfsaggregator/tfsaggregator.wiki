@@ -34,3 +34,6 @@ The equivalent rule in the policy is
 ```
 
 Note the cast on fields' values.
+______
+
+Previous topic: [Common Pitfalls](Scripting-Pitfalls)

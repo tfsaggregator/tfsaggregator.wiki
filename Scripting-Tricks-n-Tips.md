@@ -120,4 +120,7 @@ self.Parent["Custom.RemainingWork"] = (double)(self.Parent["Custom.RemainingWork
 self["Custom.PreviousRemainingWork"] = (double)(self["Microsoft.VSTS.Scheduling.RemainingWork"]??0d);
 ```
 
+______
 
+Previous topic: [Examples of Policies](Policy-Examples)
+Next topic: [Common Pitfalls](Scripting-Pitfalls)
