@@ -1,9 +1,7 @@
-## _self_ predefined variable
 
 Represents the work item that triggered the rule and corresponds to the `IWorkItemExposed` interface.
 
-
-### Fields
+## Fields collection
 
 You can access the [Fields](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.field.aspx) collection using either syntax:
 ```
@@ -35,14 +33,14 @@ The Aggregator `Field` exposes the following properties:
 
 
 
-### Parent property
+## Parent property
 Helper property to navigate a work item's parent in the Parent-Child hierarchy. Applies to any work item object.
 
 ```
 self.Parent["System.Title"]
 ```
 
-### Children property
+## Children property
 Helper property to navigate a work item's children in the Parent-Child hierarchy.
 
 ```
@@ -55,7 +53,7 @@ foreach (var child in self.Children)
 }
 ```
 
-### HasParent / HasChildren / HasRelation methods
+## HasParent / HasChildren / HasRelation methods
 Helper methods to avoid referencing null properties. Applies to any work item object.
 ```
 if (self.HasParent()) {
@@ -66,7 +64,7 @@ Always prefer the Immutable name of the Link Type, e.g. `System.LinkTypes.Hierar
 `HasRelation`.
 You can use the pre-defined `WorkItemImplementationBase.ChildRelationship` and `WorkItemImplementationBase.ParentRelationship`.
 
-### AddWorkItemLink methods
+## AddWorkItemLink methods
 Add a link to another work item.
 ```
 var parent = self;
@@ -79,18 +77,18 @@ if (!self.HasChildren())
 ```
 You can use the pre-defined `WorkItemImplementationBase.ChildRelationship` and `WorkItemImplementationBase.ParentRelationship`.
 
-### AddHyperlink method
+## AddHyperlink method
 Add an hyperlink to an URL.
 ```
 self.AddHyperlink("https://github.com/tfsaggregator/tfsaggregator", "Automatically added");
 ```
 
-### History and related properties
+## History and related properties
 `self` offers the [`History`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.history.aspx) [RevisedDate](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.reviseddate.aspx) and [Revision](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.revision.aspx) properties.
 
 In addition, the `LastRevision` property offers access to previous Fields values. 
 
-### Miscellaneous
+## Miscellaneous properties
 
 The [`IsValid`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.isvalid.aspx) method is important to check is you set some invalid field value on a work item.
 

@@ -1,6 +1,5 @@
-## Object Model
 
-Aggregator exposes three predefined variables to your rules:
+Aggregator exposes three predefined objects or variables to your rules:
 
  - [`self`](self-Object) as the pivot for all computation.
  - [`store`](store-Object) to access the entire set of work items.

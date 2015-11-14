@@ -1,11 +1,8 @@
 
-## _store_ predefined variable
-
-
 Represents the current Collection's Work Items and corresponds to the `IWorkItemRepositoryExposed` interface.
 It exposes only two methods `GetWorkItem` and `MakeNewWorkItem`.
 
-### GetWorkItem method
+## GetWorkItem method
 
 Retrieves a work item from the current Collection by ID.
 
@@ -13,7 +10,7 @@ Retrieves a work item from the current Collection by ID.
 var myWorkitem = store.GetWorkItem(42);
 ```
 
-### MakeNewWorkItem methods
+## MakeNewWorkItem methods
 Add a new WorkItem to current Collection.
 
 ```
@@ -33,7 +30,7 @@ Both methods require specifying the new work item's type.
 The new work item Fields have default values; it is not committed to the database until all the rules have fired and Aggregator returns control to TFS.
 
 <!--
-### GetGlobalList method
+## GetGlobalList method
 Retrieves the collection of items for the named Global List.
 
 ```
