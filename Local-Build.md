@@ -2,6 +2,9 @@
 ## Building the Solution
 
 To rebuild, edit or debug the code you must use Visual Studio 2015, Community or Professional Edition at a minimum.
+In addition you must install the following extensions from Visual Studio Gallery:
+- WiX 3.10
+- xUnit.net 1.0
 
 TFS is not required to build nor debugging (for this latter you can use [Remote Debugging](https://msdn.microsoft.com/en-us/library/y7f5zaaa.aspx)).
 
