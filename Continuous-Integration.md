@@ -9,11 +9,3 @@ The script build **Debug** and **Release** configuration of `TFS-Aggregator-2.sl
 
 If the tests are green, it produce the per-configuration MSIs launching the `build-installer.proj`.
 
-
-## Future enhancements
-
-Using [GitTools](https://github.com/GitTools):
- - [GitReleaseNotes](https://github.com/GitTools/GitReleaseNotes)
- - [GitVersion](https://github.com/GitTools/GitVersion)
- - [GitReleaseManager](https://github.com/GitTools/GitReleaseManager)
- - [GitLink](https://github.com/GitTools/GitLink)
