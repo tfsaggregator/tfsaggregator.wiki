@@ -1,4 +1,13 @@
 ## Pre-requisites
+### TFS ###
+
+The TFS Aggregator works with the following versions of TFS:
+
+ * TFS 2013 update 2,3,4,5
+ * TFS 2015 RTM
+ * TFS 2015 update 1
+
+The installer will detect the correct TFS version and will install the appropriate binary. If you're upgrading, please uninstall your current TFS Aggregator version, upgrade TFS, then run the installer to automatically install the matching version.
 
 ### Windows Event log
 
