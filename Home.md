@@ -1,6 +1,6 @@
 ![Logo](https://github.com/tfsaggregator/tfsaggregator/wiki/tfsaggregator.png)
 
-This server side plugin for TFS 2013 and later enables dynamic calculation of field values in TFS and more.
+This server side plugin for TFS 2013 update 2+, TFS 2015 and TFs 2015 update 1 and later enables dynamic calculation of field values in TFS and more.
 (For example: Dev work + Test Work = Total Work).
 
 ## What's new in v2
@@ -36,6 +36,7 @@ The latest [Install](https://github.com/tfsaggregator/tfsaggregator/releases) pa
 
 That is all. TFS will detect that a file was copied in and will load it in.
 
+We ship with an MSI installer which will automatically detect your TFS server folder.
 
 Troubleshooting
 ================================================
