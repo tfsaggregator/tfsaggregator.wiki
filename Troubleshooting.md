@@ -5,7 +5,7 @@ Well, this is a check list of things to double check.
 
 ## Checklist
 
- -  You are using it on a TFS 2013 or 2015 server (and you have the right version for the right server).
+ -  You are using it on a TFS 2013 (update 2 or later) or 2015 (rtm or update 1) server (and you have the right version for the right server).
  -  You have updated a work item that triggers a rule. (The TFS Aggregation only works once a work item that has aggregation rules on it is updated. This may change in a future version.)
  -  If the rule navigates between work items, work items have a proper Link (e.g. Parent-Child).
  -  You copied the DLLs and the Policies file to the plugins location on all TFS Application Tier Servers (Usually at: <Drive>`:\Program Files\Microsoft Team Foundation Server ` _version_`\Application Tier\Web Services\bin\Plugins`)
