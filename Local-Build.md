@@ -13,7 +13,7 @@ TFS is not required to build nor debugging (for this latter you can use [Remote 
 
 Building requires a number of TFS assemblies that cannot be redistributed. You can find the complete list in these files 
 
- - TFS 2013: `References/2013/PLACEHOLDER.txt`
+ - TFS 2013 update 2 or newer: `References/2013/PLACEHOLDER.txt`
  - TFS 2015: `References/2015/PLACEHOLDER.txt`
  - TFS 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
 
@@ -24,7 +24,7 @@ if you have TFS 2015 or TFS 2013 installed on your development machine, the asse
 
 The Build Configuration selected, like _Debug-2013_ or _Release-2015_, determines the target TFS version, that is the referenced assemblies.
 
-Sadly, [TFS 2015 Update 1 introduces a breaking change in the API](http://blogs.msdn.com/b/visualstudioalm/archive/2015/10/13/breaking-change-in-tfs-2015-update-1-for-server-side-plugins.aspx), so you can find some [conditionally compiled](https://msdn.microsoft.com/en-us/library/4y6tbswk.aspx) code based on the symbols `TFS2013`, `TFS2015` or `TFS2015u1`.
+Sadly, similar [to the release of TFS 2013 update 2 when there were breakign changes](http://blogs.ripple-rock.com/rorystreet/2014/05/08/WhereIsWorkItemChangedEventInTFS2013Update2.aspx), [TFS 2015 Update 1 introduces a breaking change in the API](http://blogs.msdn.com/b/visualstudioalm/archive/2015/10/13/breaking-change-in-tfs-2015-update-1-for-server-side-plugins.aspx), so you can find some [conditionally compiled](https://msdn.microsoft.com/en-us/library/4y6tbswk.aspx) code based on the symbols `TFS2013`, `TFS2015` or `TFS2015u1`.
 
 
 ### Version numbers
