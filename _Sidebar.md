@@ -27,3 +27,6 @@
  - [Local build](Local-Build)
  - [Debugging](Debugging)
  - [CI build](Continuous-Integration)
+
+## Examples
+ - [Auto-Open and Auto-Close](Auto-Open-Auto-Close)
