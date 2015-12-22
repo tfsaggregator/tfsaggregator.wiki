@@ -1,13 +1,16 @@
 # Example: Auto-open, Auto Close
 *Process template:* Agile
 
+```
 <rule name="AutoOpen" appliesTo="Task,Bug,User Story,Feature">
     if (self["System.State"] == "Active" && self.HasParent && ((string)self.Parent["System.State"]) != "New")
     {
         self.Parent.TransitionToState("Active", "Auto Activated");
     }
 </rule>
+```
 
+```
 <rule name="AutoClose" appliesTo="Task,Bug,User Story,Feature">
     if (self["System.State"] == "Closed" && self.HasParent && ((string)self.Parent["System.State"]) != "Closed")
     {
@@ -17,3 +20,4 @@
         }
     }
 </rule>
+```
