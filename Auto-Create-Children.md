@@ -1,4 +1,4 @@
-# Example: Auto-open, Auto Close
+# Example: Auto-Create Children
 *Process template:* Any
 
 ```
