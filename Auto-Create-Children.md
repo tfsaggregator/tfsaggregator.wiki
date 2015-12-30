@@ -14,8 +14,8 @@
         child["Title"] = "Task auto-generated for " + parent["Title"];
   
         // use the name of the relationship or one of the pre-defined static values
-        child.AddWorkItemLink(parent, WorkItemImplementationBase.ParentRelationship);
-        // child.AddWorkItemLink(parent, "parent"); //should also work
+        child.AddWorkItemLink(parent, "parent");
+        // child.AddWorkItemLink(parent, WorkItemImplementationBase.ParentRelationship); //should also work
     }
     ]]>
 </rule>
