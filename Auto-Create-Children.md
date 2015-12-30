@@ -1,6 +1,11 @@
 # Example: Auto-Create Children
 *Process template:* Any
 
+This example can serve to create a set of standard tasks for work items of a certain type. Say:
+ * Analyze issue
+ * Fix issue
+ * Test issue
+
 ```
 <!-- WorkItems -->
 <rule name="NewTask"
