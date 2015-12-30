@@ -30,3 +30,4 @@
 
 ## Examples
  - [Auto-Open and Auto-Close](Auto-Open-Auto-Close)
+ - [Auto-Create Children](Auto-Create-Children)
