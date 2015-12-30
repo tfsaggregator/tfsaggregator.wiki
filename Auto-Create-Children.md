@@ -19,6 +19,7 @@ This example can serve to create a set of standard tasks for work items of a cer
         child["Title"] = "Task auto-generated for " + parent["Title"];
   
         // use the name of the relationship or one of the pre-defined static values
+        // by adding the link to the child, you don't change the parent in this script.
         child.AddWorkItemLink(parent, "parent");
         // child.AddWorkItemLink(parent, WorkItemImplementationBase.ParentRelationship); //should also work
     }
