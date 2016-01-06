@@ -11,6 +11,8 @@
    * [store](store-Object)
    * [logger](logger-Object)
  - [Examples of Policies](Policy-Examples)
+   * [Auto-Open and Auto-Close](Auto-Open-Auto-Close)
+   * [Auto-Create Children](Auto-Create-Children)
  - [Tricks&Tips](Scripting-Tricks-n-Tips)
  - [Common Pitfalls](Scripting-Pitfalls)
  - [Upgrading from v1](Upgrade-from-v1)
@@ -27,7 +29,3 @@
  - [Local build](Local-Build)
  - [Debugging](Debugging)
  - [CI build](Continuous-Integration)
-
-## Examples
- - [Auto-Open and Auto-Close](Auto-Open-Auto-Close)
- - [Auto-Create Children](Auto-Create-Children)
