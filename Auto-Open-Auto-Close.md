@@ -17,7 +17,7 @@
     <![CDATA[
     if ((string)self["System.State"] == "Closed" && self.HasParent() && ((string)self.Parent["System.State"]) != "Closed")
     {
-        if (self.Parent.Children.Where(child => ((string)child.Parent["System.State"]) != "Removed").All(child => ((string)child.Parent["System.State"]) == "Closed")
+        if (self.Parent.Children.Where(child => ((string)child.Parent["System.State"]) != "Removed").All(child => ((string)child.Parent["System.State"]) == "Closed"))
         {
             self.Parent.TransitionToState("Closed", "Auto Closed");
         }
