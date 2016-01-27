@@ -61,15 +61,15 @@ Valid values are:
 
 
 ```
-    <rule name="Noop" appliesTo="Task" hasFields="System.Title,System.Description">
+    <rule name="Noop" appliesTo="Task,Bug" hasFields="System.Title,System.Description">
     </rule>
 ```
 
 **rule**: Represents a single aggregation rule. (Repeatable)
 
  - **name**: The name of this aggregation rule. (Mandatory)
- - **appliesTo**: The name of the work item type that this aggregation will target. (Optional)
- - **hasFields**: The work item must have the listed fields for the rule to apply. (List, Optional)
+ - **appliesTo**: The name of the work item type that this aggregation will target. (All: *, List, Optional, List separators: ,;)
+ - **hasFields**: The work item must have the listed fields for the rule to apply. (All: *, List, Optional, List separators: ,;)
  - **_content_**: the script to execute when the rule triggers. (Mandatory)
    The `self` (`$self` in PowerShell) variable contains the work item that triggered the plugin.
    The `self` (`$self` in PowerShell) variable contains the work item that triggered the plugin.
@@ -88,12 +88,12 @@ See [Scripting](Scripting) for additional details on Rules' code.
 All scopes must match for the policy to apply (logical _and_).
 
 ```
-        <collectionScope collections="*" />
+        <collectionScope collections="DefaultCollection" />
 ```
 
 **collectionScope**: Scope the policy to a list of collections. (Optional)
 
- - **collections**: The TFS Collection to which the policy applies. (List, Mandatory)
+ - **collections**: The TFS Collection to which the policy applies. (All: *, List, Mandatory, List separators: ,;)
 
 ```
         <templateScope name="Scrum" typeId="" minVersion="0.0" maxVersion="10.0" />
@@ -101,9 +101,9 @@ All scopes must match for the policy to apply (logical _and_).
 
 **templateScope**: Scope the policy to Team Projects using a particular Process Template. (Optional, Repeatable)
 
- - **name**: Name of Process Template matching. (Mandatory/Optional)
+ - **name**: Name of Process Template matching. (Mandatory, mutually exclusive with typeid)
  - (Not working due to Microsoft not setting these values for on-premise installations)
-  - **typeId**: Process Template GUID to match. (Optional/Mandatory)
+  - **typeId**: Process Template GUID to match. (Mandatory, mutually exclusive with name)
   - **minVersion**: Minimum version for Process Template. (Optional)
   - **maxVersion**: Minimum version for Process Template. (Optional)
 
@@ -117,7 +117,7 @@ All scopes must match for the policy to apply (logical _and_).
 
 **projectScope**: Scope the policy to listed Team Projects. (Optional)
 
- - **projects**: List of Team Project names. (List, Mandatory)
+ - **projects**: List of Team Project names. (All: *, List, Mandatory, List separators: ,;)
 
 ```
         <ruleRef name="Noop" />
