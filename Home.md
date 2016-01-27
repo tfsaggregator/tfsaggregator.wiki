@@ -1,4 +1,6 @@
-![Logo](https://github.com/tfsaggregator/tfsaggregator/wiki/tfsaggregator.png)
+# ![Logo](https://github.com/tfsaggregator/tfsaggregator/wiki/tfsaggregator.png) TFS Aggregator
+
+## See table of contents for all topics =>
 
 This server side plugin for TFS 2013 update 2+, TFS 2015 and TFs 2015 update 1 and later enables dynamic calculation of field values in TFS and more.
 (For example: Dev work + Test Work = Total Work).
