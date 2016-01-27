@@ -34,7 +34,7 @@ The latest [Install](https://github.com/tfsaggregator/tfsaggregator/releases) pa
 A manual installation after building from source follows the following process:
 
  1. Download and extract the binaries from the latest release
- 2. Create a file named `TFSAggregator2.ServerPlugin.policies` (or rename one of the existing samples to get started) and change the example settings to your actual settings. 
+ 2. Create a file named `TFSAggregator2.ServerPlugin.policies` (or rename one of the existing samples to get started) and change the example settings to your actual settings. [Syntax Example](https://github.com/tfsaggregator/tfsaggregator/wiki/Policy-Syntax). 
  3. Test your policy using the command line tool.
  4. Copy `TFSAggregator2.ServerPlugin.dll`, `TFSAggregator2.Core.dll` and `TFSAggregator2.ServerPlugin.policies` to the plugin location on the Application Tier of your TFS Servers
 
