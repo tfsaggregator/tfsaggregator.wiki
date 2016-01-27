@@ -29,12 +29,14 @@ Example Uses
 Setup & install
 ================================================
 
-The latest [Install](https://github.com/tfsaggregator/tfsaggregator/releases) package contains the full details to correctly setup Aggregator. The general process is:
+The latest [Install](https://github.com/tfsaggregator/tfsaggregator/releases) package contains A fully automated setup. 
+
+A manual installation after building from source follows the following process:
 
  1. Download and extract the binaries from the latest release
- 2. Create `TFSAggregator2.ServerPlugin.policies` (or rename one of the existing samples to get started) and change the example settings to your actual settings.
+ 2. Create a file named `TFSAggregator2.ServerPlugin.policies` (or rename one of the existing samples to get started) and change the example settings to your actual settings. 
  3. Test your policy using the command line tool.
- 4. Copy `TFSAggregator2.*.dll` and `TFSAggregator2.ServerPlugin.policies` to the plugin location on the Application Tier of your TFS Servers
+ 4. Copy `TFSAggregator2.ServerPlugin.dll`, `TFSAggregator2.Core.dll` and `TFSAggregator2.ServerPlugin.policies` to the plugin location on the Application Tier of your TFS Servers
 
 That is all. TFS will detect that a file was copied in and will load it in.
 
