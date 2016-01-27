@@ -1,5 +1,7 @@
 ## Migrating from v1
-If you're looking for the latest version of V1 (including a large number of fixes and security updates), you can still find it [here](https://github.com/tfsaggregator/tfsaggregator/tree/v1.0.1). 
+TFS Aggregator 2.0 is a full rewrite of the plugin. The old rule syntax is no longer supported. In case you're looking for the latest version of version 1.01, you can still find it [here](https://github.com/tfsaggregator/tfsaggregator/tree/v1.0.1) (including a large number of fixes and security updates).
+
+If you want to upgrade to 2.0 you'll have to rewrite your rules in the new format, the installation and upgrade process are explained below.
 
 **Note**: we won't provide any further support on this old version. But if you have a large investment in the old-style rules, it may provide you a better, stabler version until you're ready to move to V2. 
 
