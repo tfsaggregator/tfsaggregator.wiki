@@ -64,6 +64,17 @@ To configure Aggregator you must add new rules in the policy file.
 
 See [Console Application](Console-App) for more information on using the command line tool.
 
+## Upgrade TFS to a new version
+Due to the fact that there have been breaking changes between TFS Server Object Model versions, there may be a need to fix the TFS aggregator after an upgrade.
+
+When upgrading from/to specific versions, you need to uninstall TFS aggregator before upgrading teh Application Tier server re-install it afterwards.
+
+* TFS 2013 update 2+
+ * to TFS 2015 or later
+* TFS 2015 RTM
+ * to TFS 2015 update 1
+
+An uninstall+reinstall is required, repairing may not work. TFS will detect the incompatibility and will not load the plugin if the version mismatches.
 
 ## Manual Setup
 
