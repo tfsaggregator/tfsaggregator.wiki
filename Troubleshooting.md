@@ -46,7 +46,7 @@ Use a value like `Verbose` or `Diagnostic`.
     </runtime>
 ```
 
-Then you need to download **DebugView** from Microsoft's SysInternals site.
+Then you need to download [**DebugView**](https://technet.microsoft.com/en-us/sysinternals/debugview.aspx) from Microsoft's SysInternals site.
 
 DebugView is a Trace Listener and will capture the trace messages from TFSAggregator.
 ![TFSAggregator messages in DebugView](https://github.com/tfsaggregator/tfsaggregator/wiki/messages-in-dbgview.png)
