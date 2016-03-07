@@ -5,7 +5,7 @@ Represents the work item that triggered the rule and corresponds to the `IWorkIt
 
 You can access the [Fields](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.field.aspx) collection using either syntax:
 ```
-self.Field["field_name"]
+self.Fields["field_name"]
 ```
 or simply
 ```
