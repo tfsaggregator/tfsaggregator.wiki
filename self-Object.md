@@ -7,12 +7,9 @@ You can access the [Fields](https://msdn.microsoft.com/en-us/library/microsoft.t
 ```
 self.Fields["field_name"]
 ```
-or simply
-```
-self["field_name"]
-```
+Prefer using Reference names e.g. `System.Title` as they do not depend on localization and are more resilient to Process template changes.
 
-Prefer using Reference names e.g. `System.Title`.
+To simply access a field value, you can use `self["field_name"]` as a shorthand for `self.Fields["field_name"].Value`
 
 For numeric and dates you may prefer using
 ```
