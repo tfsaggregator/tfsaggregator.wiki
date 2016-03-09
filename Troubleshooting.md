@@ -54,7 +54,7 @@ DebugView is a Trace Listener and will capture the trace messages from TFSAggreg
 
 > **You have to run DebugView on _all_ TFS Application Tier machines**.
 
-We would recommend adding the `*TFSAggregator:*` filter to DebugView so that you only see the TFSAggregator traces.
+We would recommend adding the `*TFSAggregator*` filter to DebugView so that you only see the TFSAggregator traces.
 
 ![](https://github.com/tfsaggregator/tfsaggregator/wiki/dbg-view-filter.png)
 
