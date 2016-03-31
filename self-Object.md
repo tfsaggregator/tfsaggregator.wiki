@@ -83,7 +83,7 @@ self.AddHyperlink("https://github.com/tfsaggregator/tfsaggregator", "Automatical
 ## History and related properties
 `self` offers the [`History`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.history.aspx) [RevisedDate](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.reviseddate.aspx) and [Revision](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.revision.aspx) properties.
 
-In addition, the `LastRevision` property offers access to previous Fields values. 
+In addition, the `LastRevision` property offers access to latest Fields values. While `PreviousRevision` and `NextRevision` can be used to traverse the history of the workitem.
 
 ## Miscellaneous properties
 
