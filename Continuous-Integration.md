@@ -1,7 +1,14 @@
 
 We use [AppVeyor](http://www.appveyor.com/) for Continuous Integration, so the `appveyor.yml` file is our CI build script.
 
-No build of feature branches, only **master** and **develop**. 
+CI Builds for:
+ * develop
+ * feature/*
+
+Builds that actually generate artifacts:
+ * master
+ * release/*
+ * hotfix/*
 
 The `Reference` folder is filled with files from a private source, as the assemblies are not redistributable. As explained in [Local build](Local-Build) these assemblies are tied to the target TFS version.
 
