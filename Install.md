@@ -74,6 +74,9 @@ When upgrading from/to specific versions, you need to uninstall TFS aggregator b
  * to TFS 2015 or later
 * TFS 2015 RTM
  * to TFS 2015 update 1
+ * to TFS 2015 update 2
+* TFS 2015 Update 1
+ * to TFS 2015 update 2
 
 An uninstall+reinstall is required, repairing may not work. TFS will detect the incompatibility and will not load the plugin if the version mismatches.
 
