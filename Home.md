@@ -2,8 +2,9 @@
 
 ## See table of contents for all topics =>
 
-This server side plugin for TFS 2013 update 2+, TFS 2015 and TFs 2015 update 1 and later enables dynamic calculation of field values in TFS and more.
-(For example: Dev work + Test Work = Total Work).
+This server side plugin for TFS 2013 update 2+, TFS 2015 and TFS 2015 update 1 and 2 and later enables dynamic calculation of field values in TFS and more.
+
+(For example: `Dev work + Test Work = Total Work`).
 
 ## What's new in v2
 
@@ -67,6 +68,7 @@ You can find the complete list:
  - 2013: `References/2013/PLACEHOLDER.txt`
  - 2015: `References/2015/PLACEHOLDER.txt`
  - 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
+ - 2015 Update 2: `References/2015.2/PLACEHOLDER.txt`
 
 if you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
 
