@@ -8,7 +8,7 @@ Well, this is a check list of things to double check.
  -  You are using it on a TFS 2013 (update 2 or later) or 2015 (rtm or update 1) server (and you have the right version for the right server).
  -  You have updated a work item that triggers a rule. (The TFS Aggregation only works once a work item that has aggregation rules on it is updated. This may change in a future version.)
  -  If the rule navigates between work items, work items have a proper Link (e.g. Parent-Child).
- -  You copied the DLLs and the Policies file to the plugins location on all TFS Application Tier Servers (Usually at: <Drive>`:\Program Files\Microsoft Team Foundation Server ` _version_`\Application Tier\Web Services\bin\Plugins`)
+ -  You copied the DLLs and the Policies file to the plugins location on all TFS Application Tier Servers (Usually at: <Drive>`:\Program Files\Microsoft Team Foundation Server {version}\Application Tier\Web Services\bin\Plugins`)
  -  You have valid names for source and destination fields in `TFSAggregator2.ServerPlugin.policies`.
  -  When you saved the file you saved it as UTF-8 encoding (in Notepad++ it is called “utf-8 without BOM”) (This should not be an issue, but it does not hurt to check).
  -  You have given permission to the user running the plugin, e.g. add the "TFS Service Account" to the **Project Collection Administrators** TFS Group.
