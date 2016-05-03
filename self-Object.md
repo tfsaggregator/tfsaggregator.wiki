@@ -110,7 +110,7 @@ It is particularly useful for traversing many links.
 ### Example
 
 ```
-var tests = self.FollowingLinks("Tested-By").WhereTypeIs("Test Case");
+var tests = self.FollowingLinks("Microsoft.VSTS.Common.TestedBy-Forward").WhereTypeIs("Test Case");
 foreach (var test in tests)
 {
    if (test["Microsoft.VSTS.Common.Severity"] == "1 - Critical") {
