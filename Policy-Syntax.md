@@ -53,7 +53,7 @@ Valid values are:
     * `PS`,`POWERSHELL` -- *Experimental*!
 
 ```
-        <authentication autoImpersonate="true" />
+        <server baseUrl="http://localhost:8080/tfs" />
 ```
 
 **server**: Define server configuration. (2.1, Once, Optional)
