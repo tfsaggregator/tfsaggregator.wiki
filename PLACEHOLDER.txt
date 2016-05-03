@@ -1,1 +1,1 @@
-This folder contains a snapshot of project Wiki.
+This folder contains a snapshot of TFS Aggregator project Wiki.

@@ -7,6 +7,10 @@ That way your rules will work on process templates in different languages: **Pri
 
 Also the name may change in different template or newer version of the same template. Your rules are more likely to survive TFS upgrades unharmed.
 
+## Use Link Types' Reference Names
+
+Write your rules using the Reference name for link types, e.g. `Microsoft.VSTS.Common.TestedBy-Forward`.
+
 ## Field can be null
 
 Remember that a work item field value is of type `object` and can be null.
@@ -52,9 +56,11 @@ if (self.HasParent())
 }
 ```
 
-The output is visible using **DebugView** from Microsoft's SysInternals site at <http://technet.microsoft.com/en-us/sysinternals/bb896647>.
+The output is sent to debugger output and .Net Trace. 
 
-DebugView is a Trace Listener and will capture the trace messages from TFSAggregator.
+You can use **DebugView** from Microsoft's SysInternals site at <http://technet.microsoft.com/en-us/sysinternals/bb896647>.
+
+DebugView is a lightweight Trace Listener and will capture the trace messages from TFSAggregator.
 ![TFSAggregator messages in DebugView](https://github.com/tfsaggregator/tfsaggregator/wiki/messages-in-dbgview.png)
 
 We would recommend adding the `*TFSAggregator:*` filter to DebugView so that you only see the TFSAggregator traces.
@@ -83,7 +89,7 @@ Instead of scoping Rules to a Collection or a set of Projects, you can define to
 ```
 <templateScope name="Scrum" />
 ```
-Remember that the name is matched exactly.
+Remember that name must match exactly.
 Verify before each TFS upgrade if any Process Template has changed name and update your policies eventually. 
 
 

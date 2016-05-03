@@ -16,6 +16,7 @@ Building requires a number of TFS assemblies that cannot be redistributed. You c
  - TFS 2013 update 2 or newer: `References/2013/PLACEHOLDER.txt`
  - TFS 2015: `References/2015/PLACEHOLDER.txt`
  - TFS 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
+ - TFS 2015 Update 2: `References/2015.2/PLACEHOLDER.txt`
 
 if you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
 
@@ -29,7 +30,7 @@ Sadly, similar [to the release of TFS 2013 update 2 when there were breakign cha
 
 ### Version numbers
 
-Assemblies produced locally always have the `2.0.0.0` version, at least until we further enhance the build scripts.
+Assemblies produced locally always have the `2.2.0.0` version, at least until we further enhance the build scripts.
 
 
 
@@ -65,6 +66,6 @@ Three MSBuild properties `BuildSolution`, `CollectFiles`, `BuildMSI`, whose mean
 msbuild build-installer.proj /p:Configuration=Release /p:BuildSolution=False /p:CollectFiles=False /p:BuildMSI=True
 ```
 
-MSI file is available in `Setup.Aggregator\bin\$(Configuration)` as `TFSAggregator-0.0.2-local-$(Configuration).msi`. Notice the zero version number to highlight that is has been produced locally.
+MSI file is available in `Setup.Aggregator\bin\$(Configuration)` as `TFSAggregator-0.2.2-local-$(Configuration).msi`. Notice the zero version number to highlight that is has been produced locally.
 
 > **Caveat: avoid modifying anything in this area unless you are fluent in MSBuild, WiX and Windows Installer technologies.**

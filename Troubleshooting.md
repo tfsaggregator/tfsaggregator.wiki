@@ -5,7 +5,7 @@ Well, this is a check list of things to double check.
 
 ## Checklist
 
- -  You are using it on a TFS 2013 (update 2 or later) or 2015 (rtm or update 1) server (and you have the right version for the right server).
+ -  You are using it on a TFS 2013 (update 2 or later) or 2015 (RTM or later) server (and you have the right version for the right server).
  -  You have updated a work item that triggers a rule. (The TFS Aggregation only works once a work item that has aggregation rules on it is updated. This may change in a future version.)
  -  If the rule navigates between work items, work items have a proper Link (e.g. Parent-Child).
  -  You copied the DLLs and the Policies file to the plugins location on all TFS Application Tier Servers (Usually at: <Drive>`:\Program Files\Microsoft Team Foundation Server {version}\Application Tier\Web Services\bin\Plugins`)
@@ -33,7 +33,7 @@ TFSAggregator2.ConsoleApp.exe run --logLevel=diagnostic --policyFile=samples\TFS
 See [Console Application](Console-App) for more information on using the command line tool.
 
 
-## Enable Logging
+## Enable Debug Logging
 
 You can also enable Logging. There are two parts to enable logging.
 
@@ -63,6 +63,52 @@ Make sure to enable the **Capture Global Win32** option.
 Download DebugView at <http://technet.microsoft.com/en-us/sysinternals/bb896647>.
 
 Note that you can use the [`logger` object](Scripting) in your rules to trace execution and  values.
+
+
+## Production Logging (2.1)
+
+TFS Aggregator log messages go to:
+- Debug output (appers in the Output window of a debugger)
+- Application EventLog (_TFS Aggregator_ source) when message level is `Warning` or `Critical`
+- Trace listeners
+
+User messages -- i.e. `logger.Log` calls in Rules -- use a specific Trace source: `TfsAggregator.User`.
+
+Now, you can send traces to a file by adding to TFS `web.config` a `system.diagnostics` section similar to the this:
+
+```
+<system.diagnostics>
+  <sources>
+    <source name="TfsAggregator.ServerPlugin" switchValue="All">
+      <listeners>
+        <remove name="Default" />
+        <add name="filelog" />
+      </listeners>
+    </source>
+    <source name="TfsAggregator.User" switchValue="All">
+      <listeners>
+        <remove name="Default" />
+        <add name="filelog" />
+      </listeners>
+    </source>
+  </sources>
+  <sharedListeners>
+    <add name="filelog"
+         type="Microsoft.VisualBasic.Logging.FileLogTraceListener, 
+                   Microsoft.VisualBasic, Version=10.0.0.0, 
+                   Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
+         BaseFileName="TfsAggregator.log"
+         DiskSpaceExhaustedBehavior="ThrowException"
+         Location="Custom"
+         CustomLocation = "C:\Temp"
+         MaxFileSize="81920000"
+         LogFileCreationSchedule="Daily"/>
+  </sharedListeners>
+  <trace autoflush="true"/>
+</system.diagnostics>
+```
+
+TFS web.config is located in `C:\Program Files\Microsoft Team Foundation Server 14.0\Application Tier\Web Services\web.config` or similar.
 
 
 ## Support

@@ -2,9 +2,20 @@
 
 ## See table of contents for all topics =>
 
-This server side plugin for TFS 2013 update 2+, TFS 2015 and TFS 2015 update 1 and 2 and later enables dynamic calculation of field values in TFS and more.
+This server side plugin for TFS 2013 update 2, TFS 2015 RTM and Update 1 and 2 enables running custom script when Work Items change,
+allowing dynamic calculation of field values in TFS and more. (For example: `Dev work + Test Work = Total Work`).
 
-(For example: `Dev work + Test Work = Total Work`).
+> TFS Server API changed frequently in the past: TFS Aggregator contains specific checks for the TFS version. TFS Aggregator binaries will work only with a specific TFS version.
+
+## What's new in v2.1
+
+ * Support for TFS 2015.2 and TFS 2015.2.1
+ * Extended logging in debug version
+ * Ability to override base Uri of the aggregator
+ * Improvements in the setup
+ * Adds `PreviousRevision`/`NextRevision` properties to Work Items to navigate history
+ * Adds `Uri` field to Work Items
+ * Removed policyscope on Workitem template GUID and revision (didn't work anyway)
 
 ## What's new in v2
 
@@ -17,8 +28,7 @@ This server side plugin for TFS 2013 update 2+, TFS 2015 and TFS 2015 update 1 a
  * Create new Work Items and Links using rules
  * and more...
 
-Example Uses
-================================================
+## Example Uses
 
  - Update the state of a Bug, PBI (or any parent) to "In Progress" when a child gets moved to "In Progress"
  - Update the state of a Bug, PBI (or any parent) to "Done" when all children get moved to "Done" or "Removed"
@@ -27,8 +37,7 @@ Example Uses
  - Sum up totals on a single work item (i.e. Dev Estimate + Test Estimate = Total Estimate)
 
 
-Setup & install
-================================================
+## Setup & install
 
 The latest [Install](https://github.com/tfsaggregator/tfsaggregator/releases) package contains A fully automated setup. 
 
@@ -43,13 +52,22 @@ That is all. TFS will detect that a file was copied in and will load it in.
 
 We ship with an MSI installer which will automatically detect your TFS server folder.
 
-Troubleshooting
-================================================
+> WARNING When upgrading your TFS server you should uninstall the TFS Aggregator prior to the upgrade and then run the new installer when your server upgrade has completed.
+
+
+## Betas
+You can pick development binaries directly from AppVeyor, see [CI build](Continuous-Integration) for details.
+
+
+## Troubleshooting
 Is it not working? Here is the troubleshooting and how to get help page: [TFS Aggregator Troubleshooting](Troubleshooting)
 
 
-Migrating from v1
-================================================
+## Migrating from v2
+No action required.
+
+
+## Migrating from v1
 If you used TFS Aggregator in the past, [here](Upgrade-from-v1) are the instructions on switching from older versions.
 
 If you're looking for the latest version of V1 (including a large number of fixes and security updates), you can still find it [here](https://github.com/tfsaggregator/tfsaggregator/tree/8ae990810f580c161247a6f6f4720d9b72d98288). 
@@ -58,18 +76,17 @@ If you're looking for the latest version of V1 (including a large number of fixe
 
 **Note**: You can run both V1 and V2 side-by-side on the same TFS system, you will have to be extra careful not to create infinite loops though.
 
-Build and customize
-================================================
-We used Visual Studio Community Edition 2015 to develop this version.
-It requires a number of TFS assemblies that cannot be redistributed. 
+## Build and customize
+We used Visual Studio Community Edition 2015 Update 2 to develop this version.
+Compiling requires a number of TFS assemblies that cannot be redistributed. 
 
-You can find the complete list:
+You can find the complete list in these files:
 
- - 2013: `References/2013/PLACEHOLDER.txt`
- - 2015: `References/2015/PLACEHOLDER.txt`
+ - 2013 Update 2 and later: `References/2013/PLACEHOLDER.txt`
+ - 2015 RTM: `References/2015/PLACEHOLDER.txt`
  - 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
  - 2015 Update 2: `References/2015.2/PLACEHOLDER.txt`
 
-if you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
+If you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
 
 More information on customizing and the internal design of TFS Aggregator is [here](Developer-Info).

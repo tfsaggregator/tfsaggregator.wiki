@@ -15,6 +15,7 @@
    * [Auto-Create Children](Auto-Create-Children)
  - [Tricks&Tips](Scripting-Tricks-n-Tips)
  - [Common Pitfalls](Scripting-Pitfalls)
+   * [History field](History-Field)
  - [Upgrading from v1](Upgrade-from-v1)
 
 ## Install and test

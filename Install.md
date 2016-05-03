@@ -99,6 +99,13 @@ New-EventLog -LogName "Application" -Source "TFSAggregator"
 
 TFS detects automatically that a file was copied in and will load it in.
 
+You can verify if assembly version matches TFS version using this Powershell code
+
+```
+$pathToAssemblyFile = "C:\Program Files\Microsoft Team Foundation Server 14.0\Application Tier\Web Services\bin\Plugins\TFSAggregator2.ServerPlugin.dll"
+[System.Reflection.Assembly]::LoadFile($pathToAssemblyFile).GetCustomAttributesData() | ?{ $_.AttributeType -eq [System.Reflection.AssemblyConfigurationAttribute] } | select ConstructorArguments
+```
+
 
 ### Manual Uninstall
 

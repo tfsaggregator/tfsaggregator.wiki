@@ -74,6 +74,8 @@ if (!self.HasChildren())
 ```
 You can use the pre-defined `WorkItemImplementationBase.ChildRelationship` and `WorkItemImplementationBase.ParentRelationship`.
 
+> Be careful to use the Immutable name of a Link Type, e.g. `System.LinkTypes.Hierarchy-Reverse`.
+
 ## AddHyperlink method
 Add an hyperlink to an URL.
 ```

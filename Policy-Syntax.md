@@ -56,6 +56,16 @@ Valid values are:
         <authentication autoImpersonate="true" />
 ```
 
+**server**: Define server configuration. (2.1, Once, Optional)
+ - **baseUrl**: Forces the URL that Aggregator use to access TFS. (Optional)
+ Can be useful is TFS is misconfigured, or you have some special requirements.
+ Avoid to use if possibile.
+
+
+```
+        <authentication autoImpersonate="true" />
+```
+
 **authentication**: Define authentication behavior. (Once, Optional)
  - **autoImpersonate**: `false` (default) the TFS Service account, `true` the user requesting. (Optional)
 
