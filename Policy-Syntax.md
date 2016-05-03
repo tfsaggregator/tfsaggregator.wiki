@@ -71,14 +71,31 @@ Valid values are:
 
 
 ```
+    <snippet name="MySnippet">
+    </snippet>
+```
+
+**snippet**: Represents a code macro rule. (2.2, Repeatable)
+ - **name**: The name of this code macro. (Mandatory)
+
+
+```
+    <function>
+    </function>
+```
+
+**function**: Contains methods callable from rules. (2.2, Repeatable)
+
+
+```
     <rule name="Noop" appliesTo="Task,Bug" hasFields="System.Title,System.Description">
     </rule>
 ```
 
-**rule**: Represents a single aggregation rule. (Repeatable)
+**rule**: Represents a single rule. (Repeatable)
 
- - **name**: The name of this aggregation rule. (Mandatory)
- - **appliesTo**: The name of the work item type that this aggregation will target. (All: *, List, Optional, List separators: ,;)
+ - **name**: The name of this rule. (Mandatory)
+ - **appliesTo**: The name of the work item type that this rule will target. (All: *, List, Optional, List separators: ,;)
  - **hasFields**: The work item must have the listed fields for the rule to apply. (All: *, List, Optional, List separators: ,;)
  - **_content_**: the script to execute when the rule triggers. (Mandatory)
    The `self` (`$self` in PowerShell) variable contains the work item that triggered the plugin.
