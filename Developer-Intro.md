@@ -36,3 +36,19 @@ do not produce artifacts, i.e. the MSI file.
 ## Wiki
 
 Wiki `master` branch content must match the latest release. To prepare documentation for a future release, use a branch as in the code repository.
+
+## Release process
+
+ -[ ] collect solved issues
+ -[ ] prepare Markdown release notes
+ -[ ] update wiki `release/v#` branch
+ -[ ] tag repo
+ -[ ] merge `release/v#` branch to `master` (use PR when possible)
+ -[ ] create GitHub Release pasting release notes
+ -[ ] merge wiki `release/v#` branch to `master` and delete it
+ -[ ] download binaries and upload to Release
+ -[ ] merge `master` branch to `develop`
+ -[ ] increment v# in `develop` branch and push
+ -[ ] update Visual Studio Gallery pasting release notes
+ -[ ] spread the news: Twitter, Blog
+ -[ ] wait for bugs to arrive
