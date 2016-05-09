@@ -22,4 +22,5 @@ Possible values are:
 ______
 
 Previous topic: [store](store-Object)
+Next topic: [Library](library-Objects)
 Up: [Objects Reference](Object-Model)
