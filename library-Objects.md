@@ -1,6 +1,19 @@
 
 Library of utility functions.
-It exposes only one static method `SendMail`.
+It exposes two static methods `SendMail` and `GetEmailAddress`.
+
+## GetEmailAddress
+Retrieve the email address for a user.
+
+You can use the DOMAIN\user form,
+```
+string email = Library.GetEmailAddress("WIN-3H7CMUV7KDM\\User1", "does-not-exists@example.com");
+```
+
+or the User Display name.
+```
+string email = Library.GetEmailAddress("User One", "does-not-exists@example.com");
+```
 
 ## SendMail
 Send an email using TFS current configuration.
@@ -12,7 +25,7 @@ string body = "It worked!";
 Library.SendMail(to, subject, body);
 ```
 
-The `From` address is configured in TFS.
+The `From` address is configured in TFS and cannot be changed.
 
 
 ______
