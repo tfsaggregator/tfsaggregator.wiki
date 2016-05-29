@@ -61,6 +61,54 @@ Always prefer the Immutable name of the Link Type, e.g. `System.LinkTypes.Hierar
 `HasRelation`.
 You can use the pre-defined `WorkItemImplementationBase.ChildRelationship` and `WorkItemImplementationBase.ParentRelationship`.
 
+
+## WorkItemLinks collection
+Allows access to the collection of work item links.
+It offers five methods:
+ * Contains
+ * Filter
+ * WhereMatches
+ * Add
+ * Remove
+
+### WorkItemLinks.Contains
+Returns `true` if work item has the specified link.
+
+### WorkItemLinks.Filter
+Returns all links matching the type.
+It may be useful to search for specific relation (but see also [Fluent Queries](#Fluent_Queries)) or to remove a set of links.
+
+```
+var tests = self.WorkItemLinks.Filter("Tested By");
+foreach(var link in tests) {
+   if (link.Target.Id == 42) {
+      self.WorkItemLinks.Remove(link);
+   }
+}
+```
+You may find the [`RemoveWorkItemLinks`](RemoveWorkItemLinks_method) method more simple to use.
+
+### WorkItemLinks.WhereMatches
+Similar to `Filter` accept the `*` wildcard.
+
+### WorkItemLinks.Add
+Adds the specified link.
+You may find the [`AddWorkItemLink`](#AddWorkItemLink_methods) method more simple to use.
+
+### WorkItemLinks.Remove
+Remove the specified link.
+
+```
+var tests = self.WorkItemLinks.Filter("Tested By");
+foreach(var link in tests) {
+   if (link.Target.Id == 42) {
+      self.WorkItemLinks.Remove(link);
+   }
+}
+```
+You may find the [`RemoveWorkItemLinks`](RemoveWorkItemLinks_method) method more simple to use.
+
+
 ## AddWorkItemLink methods
 Add a link to another work item.
 ```
@@ -74,10 +122,20 @@ if (!self.HasChildren())
 ```
 You can use the pre-defined `WorkItemImplementationBase.ChildRelationship` and `WorkItemImplementationBase.ParentRelationship`.
 
-> Be careful to use the Immutable name of a Link Type, e.g. `System.LinkTypes.Hierarchy-Reverse`.
+> Prefer using the Immutable name of a Link Type, e.g. `System.LinkTypes.Hierarchy-Reverse`.
+
+## RemoveWorkItemLink method
+Remove the work item link of the specified `linkTypeName` referencing the specified work item.
+
+> Prefer using the Immutable name of a Link Type, e.g. `System.LinkTypes.Hierarchy-Reverse`.
+
+## RemoveWorkItemLinks method
+Remove all the work item links of the specified `linkTypeName`.
+
+> Prefer using the Immutable name of a Link Type, e.g. `System.LinkTypes.Hierarchy-Reverse`.
 
 ## AddHyperlink method
-Add an hyperlink to an URL.
+Add an hyperlink to an URL with optional comment.
 ```
 self.AddHyperlink("https://github.com/tfsaggregator/tfsaggregator", "Automatically added");
 ```
@@ -86,6 +144,8 @@ self.AddHyperlink("https://github.com/tfsaggregator/tfsaggregator", "Automatical
 `self` offers the [`History`](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.history.aspx) [RevisedDate](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.reviseddate.aspx) and [Revision](https://msdn.microsoft.com/en-us/library/microsoft.teamfoundation.workitemtracking.client.workitem.revision.aspx) properties.
 
 In addition, the `LastRevision` property offers access to latest Fields values. While `PreviousRevision` and `NextRevision` can be used to traverse the history of the workitem.
+
+Please read the information at [History field](History-Field).
 
 ## Miscellaneous properties
 
@@ -101,13 +161,13 @@ You can get the [`Id`](https://msdn.microsoft.com/en-us/library/microsoft.teamfo
 
 ## Fluent Queries
 
-You can get work items related using the utility methods to build a query. Applies to any work item object.
+You can get a set of related work items using the following utility methods to build a query. They applies to any work item object.
 
  - `WhereTypeIs` filters on work item type
  - `AtMost` depth of search, i.e. maximum number of links to follow
  - `FollowingLinks` filters on link type
 
-It is particularly useful for traversing many links.
+It is particularly useful for traversing many links levels.
 
 ### Example
 
