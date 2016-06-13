@@ -1,5 +1,5 @@
 
-Library of utility functions.
+Library of utility functions. (**v2.2**)
 It exposes two static methods `SendMail` and `GetEmailAddress`.
 
 ## GetEmailAddress
