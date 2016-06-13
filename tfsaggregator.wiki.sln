@@ -1,0 +1,103 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25123.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Writing Rules and Policies", "Writing Rules and Policies", "{C1A9C30D-5570-46CC-9FE9-DE54A58ABE6C}"
+	ProjectSection(SolutionItems) = preProject
+		History-Field.md = History-Field.md
+		Policy-Syntax.md = Policy-Syntax.md
+		Scripting-Pitfalls.md = Scripting-Pitfalls.md
+		Scripting-Tricks-n-Tips.md = Scripting-Tricks-n-Tips.md
+		Scripting.md = Scripting.md
+		Upgrade-from-v1.md = Upgrade-from-v1.md
+		Writing-Rules.md = Writing-Rules.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Install and test", "Install and test", "{A943677C-00F8-4D35-A07E-3564913CA439}"
+	ProjectSection(SolutionItems) = preProject
+		Console-App.md = Console-App.md
+		Install.md = Install.md
+		Security.md = Security.md
+		Troubleshooting.md = Troubleshooting.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Building and modifying", "Building and modifying", "{588BB951-3B6A-4DC3-8CF3-AFF611AF3F0E}"
+	ProjectSection(SolutionItems) = preProject
+		Continuous-Integration.md = Continuous-Integration.md
+		Debugging.md = Debugging.md
+		Developer-Intro.md = Developer-Intro.md
+		Local-Build.md = Local-Build.md
+		Source-Code.md = Source-Code.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{32C50EF1-3D7B-4ED1-B7DD-5CF4D3E33248}"
+	ProjectSection(SolutionItems) = preProject
+		_Sidebar.md = _Sidebar.md
+		calculated-field.png = calculated-field.png
+		Home.md = Home.md
+		PLACEHOLDER.txt = PLACEHOLDER.txt
+		tfsaggregator.png = tfsaggregator.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "media", "media", "{1DB78E6F-6E77-4CD0-9817-4F5FEA5645FD}"
+	ProjectSection(SolutionItems) = preProject
+		dbg-view-filter.png = dbg-view-filter.png
+		messages-in-dbgview.png = messages-in-dbgview.png
+		VisualStudio-Xml-Schema.png = VisualStudio-Xml-Schema.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "media", "media", "{C79E675F-90F9-4F67-BF8B-C6C099A7EFA1}"
+	ProjectSection(SolutionItems) = preProject
+		accept-license.png = accept-license.png
+		console-app.png = console-app.png
+		dbg-view-filter.png = dbg-view-filter.png
+		live-scenario.png = live-scenario.png
+		messages-in-dbgview.png = messages-in-dbgview.png
+		program-files.png = program-files.png
+		test-scenario.png = test-scenario.png
+		TFS-required.png = TFS-required.png
+		unblock-MSI.png = unblock-MSI.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "media", "media", "{A67ED6E0-3A00-4DD9-A28A-4CF3A119B585}"
+	ProjectSection(SolutionItems) = preProject
+		AppVeyor-Artifacts.png = AppVeyor-Artifacts.png
+		AppVeyor-Build.png = AppVeyor-Build.png
+		AppVeyor-History.png = AppVeyor-History.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "How it Works", "How it Works", "{5B3B3153-810E-431A-A92E-16105BDB483A}"
+	ProjectSection(SolutionItems) = preProject
+		How-it-Works.md = How-it-Works.md
+		live-scenario.png = live-scenario.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Objects Reference", "Objects Reference", "{EACB0EDB-5288-4ED8-B027-5EF41F322229}"
+	ProjectSection(SolutionItems) = preProject
+		library-Objects.md = library-Objects.md
+		logger-Object.md = logger-Object.md
+		Object-Model.md = Object-Model.md
+		self-Object.md = self-Object.md
+		store-Object.md = store-Object.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Examples of Policies", "Examples of Policies", "{B721CB16-F647-4BB4-B1AF-A63BAC712D79}"
+	ProjectSection(SolutionItems) = preProject
+		Auto-Create-Children.md = Auto-Create-Children.md
+		Auto-Open-Auto-Close.md = Auto-Open-Auto-Close.md
+		Policy-Examples.md = Policy-Examples.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1DB78E6F-6E77-4CD0-9817-4F5FEA5645FD} = {C1A9C30D-5570-46CC-9FE9-DE54A58ABE6C}
+		{C79E675F-90F9-4F67-BF8B-C6C099A7EFA1} = {A943677C-00F8-4D35-A07E-3564913CA439}
+		{A67ED6E0-3A00-4DD9-A28A-4CF3A119B585} = {588BB951-3B6A-4DC3-8CF3-AFF611AF3F0E}
+		{EACB0EDB-5288-4ED8-B027-5EF41F322229} = {C1A9C30D-5570-46CC-9FE9-DE54A58ABE6C}
+		{B721CB16-F647-4BB4-B1AF-A63BAC712D79} = {C1A9C30D-5570-46CC-9FE9-DE54A58ABE6C}
+	EndGlobalSection
+EndGlobal

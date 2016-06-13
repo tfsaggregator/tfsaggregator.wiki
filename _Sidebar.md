@@ -10,6 +10,7 @@
    * [self](self-Object)
    * [store](store-Object)
    * [logger](logger-Object)
+   * [Library](library-Objects) (2.2)
  - [Examples of Policies](Policy-Examples)
    * [Auto-Open and Auto-Close](Auto-Open-Auto-Close)
    * [Auto-Create Children](Auto-Create-Children)
