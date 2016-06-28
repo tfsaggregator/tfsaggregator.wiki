@@ -2,14 +2,13 @@
 
 ## See table of contents for all topics =>
 
-This server side plugin for TFS 2013 update 2, TFS 2015 RTM and Update 1 and 2 enables running custom script when Work Items change,
-allowing dynamic calculation of field values in TFS and more. (For example: `Dev work + Test Work = Total Work`).
+This server side plugin for TFS 2013 update 2, TFS 2015 RTM and Update 1, 2 and 3 enables running custom script when Work Items change, allowing dynamic calculation of field values in TFS and more. (For example: `Dev work + Test Work = Total Work`).
 
 > TFS Server API changed frequently in the past: TFS Aggregator contains specific checks for the TFS version. TFS Aggregator binaries will work only with a specific TFS version.
 
 ## What's new in v2.1
 
- * Support for TFS 2015.2 and TFS 2015.2.1
+ * Support for TFS 2015.2, TFS 2015.2.1 and TFS 2015.3
  * Extended logging in debug version
  * Ability to override base Uri of the aggregator
  * Improvements in the setup
@@ -85,7 +84,7 @@ You can find the complete list in these files:
  - 2013 Update 2 and later: `References/2013/PLACEHOLDER.txt`
  - 2015 RTM: `References/2015/PLACEHOLDER.txt`
  - 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
- - 2015 Update 2: `References/2015.2/PLACEHOLDER.txt`
+ - 2015 Update 2 or 3: `References/2015.2/PLACEHOLDER.txt`
 
 If you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
 
