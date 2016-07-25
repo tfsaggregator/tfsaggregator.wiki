@@ -21,7 +21,7 @@ Possible values are:
 
 Each message goes to
 * Debug output (visible using DebugView)
-* Application EventLog using `TFS Aggregator` source, when level is at **Warning** or **Critical** level
+* Windows _Application_ EventLog using `TFS Aggregator` source, when level is at **Warning** or **Critical** level
 * .Net Trace listeners
 
 The .Net Trace Source for user messages is `TfsAggregator.User`; TFS Aggregator own messages have `TfsAggregator.ServerPlugin` Trace Source.
