@@ -16,13 +16,13 @@ If you launch the command without arguments, it will display an help screen.
 ### Options
 The available options are:
 
-| Option (short) | Option (long form) | Usage                                                                               |
-|----------------|--------------------|-------------------------------------------------------------------------------------|
+| Option <br> (short form) | Option <br> (long form) | Usage                                                                      |
+|------|------------------------------------|-------------------------------------------------------------------------------------|
 | `-h` | `--help`                           | Shows help message and exit                                                         |
 | `-f` | `--policyFile=VALUE`               | Policy file to test                                                                 |
 | `-c` | `--teamProjectCollectionUrl=VALUE` | TFS Team Project Collection Url, e.g. `http://localhost:8080/tfs/DefaultCollection` |
 | `-p` | `--teamProjectName=VALUE`          | TFS Team Project                                                                    |
-| `-n` | `--id=VALUE <br> --workItemId=VALUE` | Work Item Id                                                                        |
+| `-n` | `--id=VALUE[,VALUE...] <br> --workItemId=VALUE[,VALUE...]` | List of Work Item Ids                                       |
 | `-l` | `--logLevel=VALUE`                 | Logging level (critical, error, warning, information, normal, verbose, diagnostic)  |
 
 The log level specified on the command line takes precedence over the level written in the policy file. 

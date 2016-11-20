@@ -5,9 +5,8 @@ The TFS Aggregator works with the following versions of TFS:
 
  * TFS 2013 update 2,3,4,5
  * TFS 2015 RTM
- * TFS 2015 update 1
- * TFS 2015 update 2
- * TFS 2015 update 3
+ * TFS 2015 update 1,2,3
+ * TFS 2017 RTM
 
 The installer will detect the correct TFS version and will install the appropriate binary. If you're upgrading, please uninstall your current TFS Aggregator version, upgrade TFS, then run the installer to automatically install the matching version.
 
@@ -69,17 +68,16 @@ See [Console Application](Console-App) for more information on using the command
 ## Upgrade TFS to a new version
 Due to the fact that there have been breaking changes between TFS Server Object Model versions, there may be a need to fix the TFS aggregator after an upgrade.
 
-When upgrading from/to specific versions, you need to uninstall TFS aggregator before upgrading teh Application Tier server re-install it afterwards.
+When upgrading from/to specific versions, you need to uninstall TFS aggregator before upgrading the Application Tier server re-install it afterwards.
 
-* TFS 2013 update 2+
- * to TFS 2015 or later
+* TFS 2013 update 5
+ * to TFS 2015 RTM
+ * to TFS 2015 update 3
 * TFS 2015 RTM
- * to TFS 2015 update 1
- * to TFS 2015 update 2
  * to TFS 2015 update 3
-* TFS 2015 Update 1
- * to TFS 2015 update 2
- * to TFS 2015 update 3
+ * to TFS 2017 RTM
+* TFS 2015 Update 3
+ * to TFS 2017
 
 An uninstall+reinstall is required, repairing may not work. TFS will detect the incompatibility and will not load the plugin if the version mismatches.
 

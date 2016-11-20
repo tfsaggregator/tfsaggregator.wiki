@@ -2,9 +2,22 @@
 
 ## See table of contents for all topics =>
 
-This server side plugin for TFS 2013 update 2, TFS 2015 RTM and Update 1, 2 and 3 enables dynamic calculation of field values in TFS and more.
+This server side plugin, for TFS 2013 update 2 up to TFS 2017 RTM, enables running custom script when Work Items change,
+allowing dynamic calculation of field values in TFS and more. (For example: Dev work + Test Work = Total Work).
 
 > TFS Server API changed frequently in the past: TFS Aggregator contains specific checks for the TFS version. TFS Aggregator binaries will work only with a specific TFS version.
+
+# Changelog
+
+## What's new in v2.2
+ * Support for TFS 2017
+ * Macro snippets and Functions for Rules and make code more modular
+ * Ability to specify server URL
+ * Support for multiple workitem Ids in Console application (issue [#178](https://github.com/tfsaggregator/tfsaggregator/issues/178))
+ * Ability to Send email from Rules
+ * Migrated CI build from AppVeyor to VSTS
+ * Use of GitVersion to manage [Semantic Versioning](http://semver.org/)
+ 
 
 ## What's new in v2.1.1
  * Fixes important bug causing very high CPU usage (see [#160](https://github.com/tfsaggregator/tfsaggregator/issues/160)).
@@ -59,14 +72,14 @@ We ship with an MSI installer which will automatically detect your TFS server fo
 
 
 ## Betas
-You can pick development binaries directly from AppVeyor, see [CI build](Continuous-Integration) for details.
+You can pick development binaries directly from VSTS, asking access to the team, see [CI build](Continuous-Integration) for details.
 
 
 ## Troubleshooting
 Is it not working? Here is the troubleshooting and how to get help page: [TFS Aggregator Troubleshooting](Troubleshooting)
 
 
-## Migrating from v2
+## Migrating from v2.x
 No action required.
 
 
@@ -89,7 +102,8 @@ You can find the complete list in these files:
  - 2015 RTM: `References/2015/PLACEHOLDER.txt`
  - 2015 Update 1: `References/2015.1/PLACEHOLDER.txt`
  - 2015 Update 2 or 3: `References/2015.2/PLACEHOLDER.txt`
+ - 2017 RTM: `References/2017/PLACEHOLDER.txt`
 
-If you have TFS 2015 or TFS 2013 installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
+If you have TFS installed on your development machine, the assemblies for that version will be loaded automatically from the installation folder.
 
 More information on customizing and the internal design of TFS Aggregator is [here](Developer-Info).

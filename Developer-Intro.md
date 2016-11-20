@@ -19,7 +19,8 @@ So, _caveat emptor_: TFS versions are scattered all-over the places.
 Note that to rebuild, edit or debug the code you must use Visual Studio 2015, Community or Professional Edition at a minimum (see [Local build](Local-Build) for details).
 TFS is not required locally: you can use Remote Debugging. 
 
-The [CI build](Continuous-Integration) page explains some important things of our CI build infrastructure in [AppVeyor](https://ci.appveyor.com/).
+The [CI build](Continuous-Integration) page explains some important things of our CI build infrastructure in [VSTS](https://tfsaggregator.visualstudio.com/).
+
 
 ## Branches
 
@@ -31,11 +32,11 @@ The [CI build](Continuous-Integration) page explains some important things of ou
 | develop   | No  | Integration branch for developers |
 | feature/* | No  | New feature, idea |
 
-do not produce artifacts, i.e. the MSI file.
 
 ## Wiki
 
 Wiki `master` branch content must match the latest release. To prepare documentation for a future release, use a branch as in the code repository.
+
 
 ## Release process
 
