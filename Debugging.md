@@ -31,7 +31,7 @@ Do not commit changes to this file!
 
 To debug attach to the `w3wp.exe` on the server and set breakpoints as you would normally.
 
-> Note. Use `12.0` for TFS 2013 and `14.0` for TFS 2015.
+> Note. Use `12.0` for TFS 2013, `14.0` for TFS 2015 and `15.0` for TFS 2017.
 
 
 ## Remote Debugging
