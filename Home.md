@@ -1,4 +1,7 @@
-# ![Logo](https://github.com/tfsaggregator/tfsaggregator/wiki/tfsaggregator.png) TFS Aggregator
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
+## ![Logo](https://github.com/tfsaggregator/tfsaggregator/wiki/tfsaggregator.png) TFS Aggregator
 
 ## See table of contents for all topics =>
 
