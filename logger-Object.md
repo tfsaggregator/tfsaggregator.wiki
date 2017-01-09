@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 
 Allows to add a trace message to the log output via the `Log` method.
 It works like `Console.WriteLine`, accepting a format string followed by optional arguments.

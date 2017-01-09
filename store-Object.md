@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 
 Represents the current Collection's Work Items and corresponds to the `IWorkItemRepositoryExposed` interface.
 It exposes only two methods `GetWorkItem` and `MakeNewWorkItem`.

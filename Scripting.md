@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 ## Script languages
 
 You can use C# and VB.Net to write your rules. Powershell also works but we had little tested it.

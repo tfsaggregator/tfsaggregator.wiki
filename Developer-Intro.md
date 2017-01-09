@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 So, you want to build yourself the binaries or want to fix a bug.
 
 To enhance or fix bugs, please read [Source code](Source-Code) page to introduce yourself to the code. In [Local build](Local-Build), we describe the build process: a mandatory read.

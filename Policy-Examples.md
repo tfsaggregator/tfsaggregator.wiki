@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 ## Sample polices
 
 The Unit tests use policy files from `UnitTests.Core\ConfigurationsForTests` folder, this are the most correct and tested. They do not show how to solve real world 

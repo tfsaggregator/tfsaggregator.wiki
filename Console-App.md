@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 The `TFSAggregator2.ConsoleApp.exe` command line tool is extremely useful to test and validate
 your policy files before applying to TFS.
 

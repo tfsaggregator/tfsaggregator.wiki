@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 So you setup TFS Aggregator and it just sits there.... doing nothing...
 
 Well, this is a check list of things to double check.

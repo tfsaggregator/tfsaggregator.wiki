@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 ## History field
 
 The History field always appends a new message, the property allows to edit the message until work item is saved.

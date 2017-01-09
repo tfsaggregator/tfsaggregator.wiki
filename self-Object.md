@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 
 Represents the work item that triggered the rule and corresponds to the `IWorkItemExposed` interface.
 

@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 The `samples\TFSAggregator2.ServerPlugin.policies` should be your **starting point**. This file contains a no-harm policy: it simply logs an "_Hello, World_" message when invoked. The comments remind the syntax. 
 
 ## Editing a policy

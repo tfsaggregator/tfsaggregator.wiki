@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 
 Library of utility functions. (**v2.2**)
 It exposes two static methods `SendMail` and `GetEmailAddress`.

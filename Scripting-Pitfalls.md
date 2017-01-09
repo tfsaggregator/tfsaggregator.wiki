@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 ## Null
 
 Any field can return `null`. Casting null to a numeric value or a date throws a `NullReferenceException`.

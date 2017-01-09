@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 This page explains the design and internal organization of TFS Aggregator v2's code.
 If you want to rebuild, customize, submit changes this is the place to start.
 

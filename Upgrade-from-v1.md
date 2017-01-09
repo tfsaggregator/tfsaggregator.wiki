@@ -1,3 +1,6 @@
+# This Wiki is being retired in favor of the new site at <https://tfsaggregator.github.io/>
+> **Do not update**, it is left here to avoid breaking links
+
 ## Migrating from v1
 TFS Aggregator 2 is a full rewrite of the plugin. The old rule syntax is no longer supported. In case you're looking for the latest version of version 1.01, you can still find it [here](https://github.com/tfsaggregator/tfsaggregator/tree/v1.0.1) (including a large number of fixes and security updates).
 
